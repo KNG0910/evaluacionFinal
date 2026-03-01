@@ -1,0 +1,3319 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <!-- ============================================ -->
+    <!-- HEAD - Configuración SEO y Metadatos         -->
+    <!-- ============================================ -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <!-- Título SEO optimizado -->
+    <title>MotoSport Pro | Tienda Online de Equipamiento y Accesorios para Motociclistas</title>
+    
+    <!-- Meta description -->
+    <meta name="description" content="MotoSport Pro: Tu tienda online especializada en equipamiento para motoristas. Cascos, chaquetas, guantes y accesorios de las mejores marcas. Envío gratis +50€ y devoluciones fáciles.">
+    
+    <!-- Meta keywords -->
+    <meta name="keywords" content="tienda moto online, equipamiento motorista, cascos moto, chaquetas moto, guantes moto, botas moto, accesorios moto, AGV, Dainese, Alpinestars">
+    
+    <!-- Autor -->
+    <meta name="author" content="MotoSport Pro">
+    
+    <!-- Favicon (placeholders) -->
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🏍️</text></svg>">
+    
+    <!-- Open Graph -->
+    <meta property="og:title" content="MotoSport Pro - Equipamiento Profesional para Motoristas">
+    <meta property="og:description" content="Descubre la mejor selección de equipamiento para moto.">
+    <meta property="og:type" content="website">
+    
+    <!-- Fuentes -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Estilos CSS -->
+    <style>
+        /* ============================================ */
+        /* MAIN.CSS - Estilos principales de la tienda  */
+        /* ============================================ */
+
+        /* -------------------------------------------- */
+        /* VARIABLES Y CONFIGURACIÓN GLOBAL             */
+        /* -------------------------------------------- */
+        :root {
+            /* Paleta de colores */
+            --color-primary: #ff6b00;
+            --color-primary-light: #ff8c33;
+            --color-primary-dark: #cc5500;
+            --color-secondary: #1a1a2e;
+            --color-text: #2c3e50;
+            --color-text-light: #6c757d;
+            --color-background: #ffffff;
+            --color-background-alt: #f8f9fa;
+            --color-border: #e9ecef;
+            
+            /* Gradientes */
+            --gradient-primary: linear-gradient(135deg, #ff6b00 0%, #ff4500 100%);
+            --gradient-secondary: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            --gradient-dark: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%);
+            --gradient-light: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%);
+            
+            /* Sombras */
+            --shadow-sm: 0 2px 4px rgba(0,0,0,0.08);
+            --shadow-md: 0 4px 6px rgba(0,0,0,0.1);
+            --shadow-lg: 0 10px 25px rgba(255,107,0,0.15);
+            --shadow-hover: 0 15px 35px rgba(255,107,0,0.25);
+            
+            /* Tipografía */
+            --font-primary: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            --font-size-xs: 0.75rem;
+            --font-size-sm: 0.875rem;
+            --font-size-base: 1rem;
+            --font-size-lg: 1.125rem;
+            --font-size-xl: 1.25rem;
+            --font-size-2xl: 1.5rem;
+            --font-size-3xl: 2rem;
+            --font-size-4xl: 2.5rem;
+            --font-size-5xl: 3rem;
+            
+            /* Espaciados */
+            --spacing-unit: 0.25rem;
+            --spacing-xs: calc(var(--spacing-unit) * 1);
+            --spacing-sm: calc(var(--spacing-unit) * 2);
+            --spacing-md: calc(var(--spacing-unit) * 4);
+            --spacing-lg: calc(var(--spacing-unit) * 6);
+            --spacing-xl: calc(var(--spacing-unit) * 8);
+            --spacing-2xl: calc(var(--spacing-unit) * 12);
+            
+            /* Bordes */
+            --border-radius-sm: 4px;
+            --border-radius-md: 8px;
+            --border-radius-lg: 12px;
+            --border-radius-xl: 16px;
+            --border-radius-full: 9999px;
+            
+            /* Transiciones */
+            --transition-fast: 0.2s ease;
+            --transition-normal: 0.3s ease;
+        }
+
+        /* -------------------------------------------- */
+        /* RESET Y ESTILOS BASE                         */
+        /* -------------------------------------------- */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+            font-size: 16px;
+        }
+
+        body {
+            font-family: var(--font-primary);
+            color: var(--color-text);
+            line-height: 1.6;
+            background: var(--gradient-light);
+        }
+
+        /* Tipografía */
+        h1 {
+            font-size: var(--font-size-5xl);
+            font-weight: 800;
+            letter-spacing: -0.02em;
+            line-height: 1.2;
+            background: var(--gradient-primary);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            margin-bottom: var(--spacing-lg);
+        }
+
+        h2 {
+            font-size: var(--font-size-4xl);
+            font-weight: 700;
+            letter-spacing: -0.01em;
+            color: var(--color-secondary);
+            position: relative;
+            margin-bottom: var(--spacing-lg);
+        }
+
+        h2::after {
+            content: '';
+            position: absolute;
+            bottom: -10px;
+            left: 0;
+            width: 80px;
+            height: 4px;
+            background: var(--gradient-primary);
+            border-radius: var(--border-radius-full);
+        }
+
+        h3 {
+            font-size: var(--font-size-2xl);
+            font-weight: 600;
+            color: var(--color-secondary);
+            margin-bottom: var(--spacing-md);
+        }
+
+        p {
+            margin-bottom: var(--spacing-md);
+        }
+
+        a {
+            color: var(--color-primary);
+            text-decoration: none;
+            transition: color var(--transition-fast);
+        }
+
+        a:hover {
+            color: var(--color-primary-dark);
+        }
+
+        img {
+            max-width: 100%;
+            height: auto;
+            display: block;
+        }
+
+        ul, ol {
+            list-style: none;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 var(--spacing-lg);
+        }
+
+        /* -------------------------------------------- */
+        /* HEADER Y NAVEGACIÓN                           */
+        /* -------------------------------------------- */
+        .site-header {
+            background: rgba(255, 255, 255, 0.95);
+            backdrop-filter: blur(10px);
+            box-shadow: var(--shadow-md);
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+
+        .top-bar {
+            background: var(--gradient-dark);
+            color: white;
+            padding: var(--spacing-xs) 0;
+            font-size: var(--font-size-sm);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .top-bar::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: -100%;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(90deg, transparent, rgba(255,255,255,0.1), transparent);
+            animation: shine 3s infinite;
+        }
+
+        @keyframes shine {
+            to { left: 100%; }
+        }
+
+        .top-bar .container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .top-bar__info {
+            margin: 0;
+        }
+
+        .top-bar__user {
+            display: flex;
+            gap: var(--spacing-md);
+        }
+
+        .top-bar__link {
+            color: white;
+        }
+
+        .main-nav .container {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: var(--spacing-md) var(--spacing-lg);
+        }
+
+        .logo__text {
+            font-size: var(--font-size-xl);
+            font-weight: 700;
+            background: var(--gradient-primary);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .nav__menu {
+            display: flex;
+            gap: var(--spacing-lg);
+            align-items: center;
+        }
+
+        .nav__link {
+            color: var(--color-secondary);
+            font-weight: 500;
+            padding: var(--spacing-sm) var(--spacing-md);
+            border-radius: var(--border-radius-md);
+            transition: all var(--transition-fast);
+        }
+
+        .nav__link:hover {
+            background: var(--gradient-primary);
+            color: white;
+            transform: translateY(-2px);
+        }
+
+        .nav__link--active {
+            background: var(--gradient-primary);
+            color: white;
+        }
+
+        .nav__item {
+            position: relative;
+        }
+
+        .nav__submenu {
+            position: absolute;
+            top: 100%;
+            left: 0;
+            background: white;
+            min-width: 200px;
+            box-shadow: var(--shadow-lg);
+            border-radius: var(--border-radius-md);
+            opacity: 0;
+            visibility: hidden;
+            transform: translateY(-10px);
+            transition: all var(--transition-normal);
+            z-index: 100;
+        }
+
+        .nav__item:hover .nav__submenu {
+            opacity: 1;
+            visibility: visible;
+            transform: translateY(0);
+        }
+
+        .nav__sublink {
+            display: block;
+            padding: var(--spacing-sm) var(--spacing-md);
+            color: var(--color-text);
+            transition: all var(--transition-fast);
+        }
+
+        .nav__sublink:hover {
+            background: var(--gradient-primary);
+            color: white;
+            padding-left: var(--spacing-lg);
+        }
+
+        .nav__toggle {
+            display: none;
+            background: none;
+            border: none;
+            cursor: pointer;
+            padding: var(--spacing-sm);
+        }
+
+        .search__form {
+            display: flex;
+            align-items: center;
+        }
+
+        .search__input {
+            padding: var(--spacing-sm);
+            border: 2px solid var(--color-border);
+            border-radius: var(--border-radius-md) 0 0 var(--border-radius-md);
+            width: 200px;
+            transition: all var(--transition-fast);
+        }
+
+        .search__input:focus {
+            border-color: var(--color-primary);
+            outline: none;
+            box-shadow: 0 0 0 3px rgba(255,107,0,0.1);
+        }
+
+        .search__button {
+            padding: var(--spacing-sm) var(--spacing-md);
+            background: var(--gradient-primary);
+            color: white;
+            border: none;
+            border-radius: 0 var(--border-radius-md) var(--border-radius-md) 0;
+            cursor: pointer;
+            transition: all var(--transition-fast);
+        }
+
+        .search__button:hover {
+            transform: translateX(2px);
+        }
+
+        /* -------------------------------------------- */
+        /* BOTONES                                        */
+        /* -------------------------------------------- */
+        .btn {
+            display: inline-block;
+            padding: var(--spacing-sm) var(--spacing-lg);
+            border: none;
+            border-radius: var(--border-radius-md);
+            font-size: var(--font-size-base);
+            font-weight: 600;
+            text-align: center;
+            cursor: pointer;
+            transition: all var(--transition-normal);
+            position: relative;
+            overflow: hidden;
+            z-index: 1;
+        }
+
+        .btn::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: var(--gradient-primary);
+            z-index: -1;
+            transition: opacity var(--transition-normal);
+        }
+
+        .btn::after {
+            content: '';
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            width: 0;
+            height: 0;
+            border-radius: 50%;
+            background: rgba(255, 255, 255, 0.3);
+            transform: translate(-50%, -50%);
+            transition: width 0.6s, height 0.6s;
+            z-index: -1;
+        }
+
+        .btn:hover::after {
+            width: 300px;
+            height: 300px;
+        }
+
+        .btn--primary {
+            color: white;
+            box-shadow: var(--shadow-lg);
+        }
+
+        .btn--primary:hover {
+            transform: translateY(-2px);
+            box-shadow: var(--shadow-hover);
+        }
+
+        .btn--secondary {
+            background: transparent;
+            color: var(--color-primary);
+            border: 2px solid var(--color-primary);
+        }
+
+        .btn--secondary::before {
+            opacity: 0;
+        }
+
+        .btn--secondary:hover {
+            color: white;
+            border-color: transparent;
+        }
+
+        .btn--secondary:hover::before {
+            opacity: 1;
+        }
+
+        .btn--large {
+            padding: var(--spacing-md) var(--spacing-xl);
+            font-size: var(--font-size-lg);
+        }
+
+        .btn--add-to-cart {
+            background: var(--gradient-dark);
+            color: white;
+            width: 100%;
+        }
+
+        .btn--add-to-cart:hover {
+            background: var(--gradient-primary);
+        }
+
+        /* -------------------------------------------- */
+        /* HERO SECTION                                  */
+        /* -------------------------------------------- */
+        .hero {
+            background: var(--gradient-secondary);
+            padding: var(--spacing-2xl) 0;
+            position: relative;
+            isolation: isolate;
+        }
+
+        .hero::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 320"><path fill="%23ffffff" fill-opacity="0.1" d="M0,96L48,112C96,128,192,160,288,160C384,160,480,128,576,122.7C672,117,768,139,864,154.7C960,171,1056,181,1152,165.3C1248,149,1344,107,1392,85.3L1440,64L1440,320L1392,320C1344,320,1248,320,1152,320C1056,320,960,320,864,320C768,320,672,320,576,320C480,320,384,320,288,320C192,320,96,320,48,320L0,320Z"></path></svg>') no-repeat bottom;
+            background-size: cover;
+            opacity: 0.1;
+            z-index: -1;
+        }
+
+        .hero__container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 var(--spacing-lg);
+            display: flex;
+            align-items: center;
+            gap: var(--spacing-xl);
+        }
+
+        .hero__content {
+            flex: 1;
+        }
+
+        .hero__title {
+            color: white;
+            -webkit-text-fill-color: white;
+            background: none;
+            margin-bottom: var(--spacing-md);
+        }
+
+        .hero__title--highlight {
+            background: linear-gradient(135deg, #fff 0%, #f0f0f0 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            display: block;
+            font-size: var(--font-size-5xl);
+        }
+
+        .hero__subtitle {
+            font-size: var(--font-size-lg);
+            color: rgba(255,255,255,0.9);
+            margin-bottom: var(--spacing-lg);
+            max-width: 600px;
+        }
+
+        .hero__cta {
+            display: flex;
+            gap: var(--spacing-md);
+            margin-bottom: var(--spacing-lg);
+            flex-wrap: wrap;
+        }
+
+        .hero__badges {
+            display: flex;
+            gap: var(--spacing-md);
+            flex-wrap: wrap;
+        }
+
+        .badge {
+            display: flex;
+            align-items: center;
+            gap: var(--spacing-xs);
+            background: rgba(255,255,255,0.15);
+            backdrop-filter: blur(10px);
+            padding: var(--spacing-xs) var(--spacing-md);
+            border-radius: var(--border-radius-full);
+            border: 1px solid rgba(255,255,255,0.2);
+            transition: all var(--transition-normal);
+        }
+
+        .badge:hover {
+            background: rgba(255,255,255,0.25);
+            transform: translateY(-2px);
+        }
+
+        .badge__icon {
+            color: white;
+            font-weight: bold;
+        }
+
+        .badge__text {
+            color: white;
+            font-size: var(--font-size-sm);
+        }
+
+        .hero__image {
+            flex: 1;
+        }
+
+        .hero__img {
+            width: 100%;
+            height: auto;
+            border-radius: var(--border-radius-lg);
+            box-shadow: var(--shadow-lg);
+            animation: float 3s ease-in-out infinite;
+        }
+
+        @keyframes float {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-20px); }
+        }
+
+        /* -------------------------------------------- */
+        /* SECTION HEADER                                */
+        /* -------------------------------------------- */
+        .section-header {
+            text-align: center;
+            max-width: 800px;
+            margin: 0 auto var(--spacing-xl);
+        }
+
+        .section-header__title {
+            margin-bottom: var(--spacing-sm);
+            text-align: center;
+        }
+
+        .section-header__title::after {
+            left: 50%;
+            transform: translateX(-50%);
+        }
+
+        .section-header__subtitle {
+            font-size: var(--font-size-lg);
+            color: var(--color-text-light);
+        }
+
+        /* -------------------------------------------- */
+        /* CATEGORÍAS                                     */
+        /* -------------------------------------------- */
+        .categories {
+            padding: var(--spacing-2xl) 0;
+            background: white;
+        }
+
+        .categories__grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: var(--spacing-lg);
+        }
+
+        .category-card {
+            background: white;
+            border-radius: var(--border-radius-lg);
+            overflow: hidden;
+            box-shadow: var(--shadow-md);
+            transition: all var(--transition-normal);
+            border: 1px solid var(--color-border);
+        }
+
+        .category-card:hover {
+            transform: translateY(-8px);
+            box-shadow: var(--shadow-hover);
+            border-color: transparent;
+        }
+
+        .category-card__image-wrapper {
+            overflow: hidden;
+            aspect-ratio: 4/3;
+        }
+
+        .category-card__image {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform var(--transition-normal);
+        }
+
+        .category-card:hover .category-card__image {
+            transform: scale(1.1);
+        }
+
+        .category-card__content {
+            padding: var(--spacing-md);
+        }
+
+        .category-card__title {
+            font-size: var(--font-size-lg);
+            margin-bottom: var(--spacing-xs);
+        }
+
+        .category-card__description {
+            font-size: var(--font-size-sm);
+            color: var(--color-text-light);
+            margin-bottom: var(--spacing-sm);
+        }
+
+        .category-card__link {
+            display: inline-flex;
+            align-items: center;
+            gap: var(--spacing-xs);
+            font-weight: 600;
+            transition: gap var(--transition-fast);
+        }
+
+        .category-card__link:hover {
+            gap: var(--spacing-sm);
+        }
+
+        /* -------------------------------------------- */
+        /* PRODUCTOS DESTACADOS                          */
+        /* -------------------------------------------- */
+        .featured-products {
+            padding: var(--spacing-2xl) 0;
+            background: var(--gradient-light);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .featured-products::before {
+            content: '';
+            position: absolute;
+            top: -50%;
+            right: -50%;
+            width: 100%;
+            height: 100%;
+            background: radial-gradient(circle, rgba(255,107,0,0.05) 0%, transparent 70%);
+            border-radius: 50%;
+            animation: rotate 20s linear infinite;
+        }
+
+        @keyframes rotate {
+            from { transform: rotate(0deg); }
+            to { transform: rotate(360deg); }
+        }
+
+        .products__grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: var(--spacing-lg);
+        }
+
+        .product-card {
+            background: white;
+            border-radius: var(--border-radius-lg);
+            overflow: hidden;
+            box-shadow: var(--shadow-md);
+            transition: all var(--transition-normal);
+            position: relative;
+        }
+
+        .product-card:hover {
+            transform: translateY(-8px) scale(1.02);
+            box-shadow: var(--shadow-hover);
+        }
+
+        .product-card__badge {
+            position: absolute;
+            top: var(--spacing-md);
+            left: var(--spacing-md);
+            background: var(--gradient-primary);
+            color: white;
+            padding: var(--spacing-xs) var(--spacing-md);
+            border-radius: var(--border-radius-full);
+            font-size: var(--font-size-xs);
+            font-weight: 600;
+            z-index: 2;
+            box-shadow: var(--shadow-sm);
+        }
+
+        .product-card__badge--new {
+            background: var(--gradient-secondary);
+        }
+
+        .product-card__image-wrapper {
+            overflow: hidden;
+            aspect-ratio: 1;
+        }
+
+        .product-card__image {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform var(--transition-normal);
+        }
+
+        .product-card:hover .product-card__image {
+            transform: scale(1.1);
+        }
+
+        .product-card__content {
+            padding: var(--spacing-md);
+        }
+
+        .product-card__title {
+            font-size: var(--font-size-base);
+            margin-bottom: var(--spacing-xs);
+            font-weight: 600;
+        }
+
+        .product-card__rating {
+            display: flex;
+            align-items: center;
+            gap: var(--spacing-xs);
+            margin-bottom: var(--spacing-xs);
+        }
+
+        .rating__stars {
+            color: #ffc107;
+        }
+
+        .rating__count {
+            color: var(--color-text-light);
+            font-size: var(--font-size-sm);
+        }
+
+        .product-card__price {
+            margin-bottom: var(--spacing-sm);
+        }
+
+        .price__current {
+            font-size: var(--font-size-lg);
+            font-weight: 600;
+            color: var(--color-primary);
+        }
+
+        .price__old {
+            font-size: var(--font-size-sm);
+            color: var(--color-text-light);
+            text-decoration: line-through;
+            margin-left: var(--spacing-xs);
+        }
+
+        /* -------------------------------------------- */
+        /* TABLA DE PRODUCTOS                            */
+        /* -------------------------------------------- */
+        .featured-table-section {
+            padding: var(--spacing-2xl) 0;
+            background: white;
+        }
+
+        .table-responsive {
+            overflow-x: auto;
+            margin: var(--spacing-lg) 0;
+            border-radius: var(--border-radius-lg);
+            box-shadow: var(--shadow-lg);
+        }
+
+        .products-table {
+            width: 100%;
+            border-collapse: collapse;
+            background: white;
+            min-width: 700px;
+        }
+
+        .products-table__caption {
+            padding: var(--spacing-md);
+            background: var(--gradient-dark);
+            color: white;
+            font-weight: 600;
+            text-align: left;
+        }
+
+        .products-table__head {
+            background: var(--gradient-dark);
+        }
+
+        .products-table__header {
+            color: white;
+            padding: var(--spacing-md);
+            text-align: left;
+            font-weight: 600;
+            border-bottom: 3px solid var(--color-primary);
+        }
+
+        .header__icon {
+            margin-right: var(--spacing-xs);
+        }
+
+        .products-table__cell {
+            padding: var(--spacing-md);
+            border-bottom: 1px solid var(--color-border);
+            vertical-align: middle;
+        }
+
+        .products-table__row:hover {
+            background: linear-gradient(90deg, rgba(255,107,0,0.05), transparent);
+        }
+
+        .products-table__row--highlight {
+            background: linear-gradient(90deg, rgba(255,107,0,0.1), transparent);
+            border-left: 4px solid var(--color-primary);
+        }
+
+        .product-info {
+            display: flex;
+            flex-direction: column;
+            gap: var(--spacing-xs);
+        }
+
+        .product-info__name {
+            color: var(--color-secondary);
+        }
+
+        .product-info__sku {
+            font-size: var(--font-size-xs);
+            color: var(--color-text-light);
+            font-family: monospace;
+        }
+
+        .product-info__badge {
+            display: inline-block;
+            background: var(--gradient-primary);
+            color: white;
+            padding: 2px 8px;
+            border-radius: var(--border-radius-full);
+            font-size: var(--font-size-xs);
+            width: fit-content;
+        }
+
+        .category-badge {
+            display: inline-block;
+            padding: var(--spacing-xs) var(--spacing-sm);
+            border-radius: var(--border-radius-full);
+            font-size: var(--font-size-xs);
+            font-weight: 600;
+            text-align: center;
+            min-width: 100px;
+        }
+
+        .category-badge--helmets {
+            background: #e3f2fd;
+            color: #1565c0;
+        }
+
+        .category-badge--jackets {
+            background: #fbe9e7;
+            color: #c62828;
+        }
+
+        .category-badge--gloves {
+            background: #e8f5e8;
+            color: #2e7d32;
+        }
+
+        .category-badge--boots {
+            background: #fff3e0;
+            color: #ef6c00;
+        }
+
+        .category-badge--accessories {
+            background: #f3e5f5;
+            color: #7b1fa2;
+        }
+
+        .price-highlight {
+            font-size: var(--font-size-lg);
+            font-weight: 600;
+            color: var(--color-primary);
+        }
+
+        .price-discount {
+            font-size: var(--font-size-xs);
+            color: #4caf50;
+            font-weight: 600;
+            margin-left: var(--spacing-xs);
+        }
+
+        .stock-badge {
+            display: inline-block;
+            padding: var(--spacing-xs) var(--spacing-sm);
+            border-radius: var(--border-radius-full);
+            font-size: var(--font-size-xs);
+            font-weight: 600;
+            margin-right: var(--spacing-xs);
+        }
+
+        .stock-badge--in {
+            background: #c8e6c9;
+            color: #2e7d32;
+        }
+
+        .stock-badge--limited {
+            background: #fff3e0;
+            color: #ef6c00;
+        }
+
+        .stock-badge--out {
+            background: #ffcdd2;
+            color: #c62828;
+        }
+
+        .stock-quantity {
+            font-size: var(--font-size-xs);
+            color: var(--color-text-light);
+        }
+
+        .products-table__footer {
+            padding: var(--spacing-md);
+            background: #f8f9fa;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+        }
+
+        .table-note {
+            text-align: center;
+            margin-top: var(--spacing-md);
+            padding: var(--spacing-sm);
+            background: #e3f2fd;
+            border-radius: var(--border-radius-md);
+            color: #1565c0;
+            font-size: var(--font-size-sm);
+            display: none;
+        }
+
+        /* -------------------------------------------- */
+        /* VALUE PROPOSITION                             */
+        /* -------------------------------------------- */
+        .value-prop {
+            padding: var(--spacing-2xl) 0;
+            background: white;
+        }
+
+        .value-prop__grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: var(--spacing-lg);
+        }
+
+        .value-card {
+            text-align: center;
+            padding: var(--spacing-xl) var(--spacing-lg);
+            background: var(--gradient-light);
+            border-radius: var(--border-radius-lg);
+            transition: all var(--transition-normal);
+            position: relative;
+            overflow: hidden;
+            border: 1px solid rgba(255,107,0,0.1);
+        }
+
+        .value-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 4px;
+            background: var(--gradient-primary);
+            transform: scaleX(0);
+            transition: transform var(--transition-normal);
+        }
+
+        .value-card:hover {
+            transform: translateY(-10px);
+            box-shadow: var(--shadow-hover);
+        }
+
+        .value-card:hover::before {
+            transform: scaleX(1);
+        }
+
+        .value-card__icon {
+            font-size: 3rem;
+            margin-bottom: var(--spacing-md);
+            animation: float 3s ease-in-out infinite;
+        }
+
+        .value-card__title {
+            margin-bottom: var(--spacing-sm);
+        }
+
+        .value-card__text {
+            color: var(--color-text-light);
+            font-size: var(--font-size-sm);
+        }
+
+        /* -------------------------------------------- */
+        /* MULTIMEDIA SECTION                            */
+        /* -------------------------------------------- */
+        .multimedia-section {
+            padding: var(--spacing-2xl) 0;
+            background: white;
+        }
+
+        .text-highlight {
+            background: var(--gradient-primary);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .gallery-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            grid-auto-rows: minmax(200px, auto);
+            gap: var(--spacing-md);
+            margin: var(--spacing-xl) 0;
+        }
+
+        .gallery-item--large {
+            grid-column: span 2;
+            grid-row: span 2;
+        }
+
+        .gallery-item--wide {
+            grid-column: span 2;
+        }
+
+        .gallery-item {
+            position: relative;
+            margin: 0;
+            border-radius: var(--border-radius-lg);
+            overflow: hidden;
+            box-shadow: var(--shadow-md);
+            transition: all var(--transition-normal);
+        }
+
+        .gallery-item:hover {
+            transform: translateY(-8px);
+            box-shadow: var(--shadow-hover);
+        }
+
+        .gallery-item__image-wrapper {
+            height: 100%;
+        }
+
+        .gallery-item__image {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform var(--transition-normal);
+        }
+
+        .gallery-item:hover .gallery-item__image {
+            transform: scale(1.1);
+        }
+
+        .gallery-item__caption {
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            padding: var(--spacing-md);
+            background: linear-gradient(to top, rgba(0,0,0,0.9), transparent);
+            color: white;
+            transform: translateY(100%);
+            transition: transform var(--transition-normal);
+        }
+
+        .gallery-item:hover .gallery-item__caption {
+            transform: translateY(0);
+        }
+
+        .caption__title {
+            display: block;
+            font-weight: 600;
+        }
+
+        .caption__text {
+            display: block;
+            font-size: var(--font-size-sm);
+            opacity: 0.9;
+        }
+
+        .video-container {
+            margin: var(--spacing-xl) 0;
+            padding: var(--spacing-lg);
+            background: white;
+            border-radius: var(--border-radius-lg);
+            box-shadow: var(--shadow-lg);
+        }
+
+        .video-wrapper {
+            position: relative;
+            border-radius: var(--border-radius-lg);
+            overflow: hidden;
+        }
+
+        .promo-video {
+            width: 100%;
+            display: block;
+        }
+
+        .video-metadata {
+            margin-top: var(--spacing-md);
+            padding: var(--spacing-md);
+            background: var(--gradient-light);
+            border-radius: var(--border-radius-md);
+            border-left: 4px solid var(--color-primary);
+        }
+
+        .metadata__info {
+            display: flex;
+            gap: var(--spacing-lg);
+            margin-bottom: var(--spacing-sm);
+            flex-wrap: wrap;
+        }
+
+        .metadata__description {
+            margin: 0;
+        }
+
+        /* -------------------------------------------- */
+        /* CONTACT SECTION                               */
+        /* -------------------------------------------- */
+        .contact-section {
+            padding: var(--spacing-2xl) 0;
+            background: var(--gradient-light);
+        }
+
+        .subtitle__note {
+            display: block;
+            font-size: var(--font-size-sm);
+            color: var(--color-text-light);
+            margin-top: var(--spacing-sm);
+        }
+
+        .contact-wrapper {
+            display: grid;
+            grid-template-columns: 1fr 1.5fr;
+            gap: var(--spacing-xl);
+            margin: var(--spacing-xl) 0;
+        }
+
+        .contact-info {
+            background: white;
+            padding: var(--spacing-lg);
+            border-radius: var(--border-radius-lg);
+            box-shadow: var(--shadow-lg);
+            border: 1px solid var(--color-border);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .contact-info::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 4px;
+            height: 100%;
+            background: var(--gradient-primary);
+        }
+
+        .contact-info__title {
+            margin-bottom: var(--spacing-lg);
+            padding-bottom: var(--spacing-sm);
+            border-bottom: 2px solid var(--color-primary);
+        }
+
+        .info-cards {
+            display: flex;
+            flex-direction: column;
+            gap: var(--spacing-md);
+            margin-bottom: var(--spacing-lg);
+        }
+
+        .info-card {
+            display: flex;
+            gap: var(--spacing-md);
+            padding: var(--spacing-md);
+            background: var(--gradient-light);
+            border-radius: var(--border-radius-md);
+            transition: all var(--transition-fast);
+            border: 1px solid transparent;
+        }
+
+        .info-card:hover {
+            transform: translateX(5px);
+            border-color: var(--color-primary);
+            background: white;
+        }
+
+        .info-card__icon {
+            font-size: 1.8rem;
+            min-width: 40px;
+        }
+
+        .info-card__title {
+            font-size: var(--font-size-base);
+            margin-bottom: var(--spacing-xs);
+        }
+
+        .info-card__link {
+            font-weight: 500;
+        }
+
+        .info-card__note {
+            font-size: var(--font-size-xs);
+            color: var(--color-text-light);
+        }
+
+        .social-contact {
+            text-align: center;
+            padding-top: var(--spacing-lg);
+            border-top: 1px solid var(--color-border);
+        }
+
+        .social-contact__links {
+            display: flex;
+            justify-content: center;
+            gap: var(--spacing-md);
+            margin-top: var(--spacing-md);
+        }
+
+        .social-contact__link {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            width: 40px;
+            height: 40px;
+            background: var(--gradient-light);
+            border-radius: 50%;
+            transition: all var(--transition-fast);
+        }
+
+        .social-contact__link:hover {
+            background: var(--gradient-primary);
+            color: white;
+            transform: translateY(-3px);
+        }
+
+        .contact-form-container {
+            background: white;
+            padding: var(--spacing-lg);
+            border-radius: var(--border-radius-lg);
+            box-shadow: var(--shadow-lg);
+        }
+
+        .form-field {
+            margin-bottom: var(--spacing-md);
+        }
+
+        .form-field__label {
+            display: block;
+            margin-bottom: var(--spacing-xs);
+            font-weight: 500;
+            color: var(--color-secondary);
+        }
+
+        .label__required {
+            color: var(--color-primary);
+        }
+
+        .label__optional {
+            color: var(--color-text-light);
+            font-weight: 400;
+            font-size: var(--font-size-sm);
+            margin-left: var(--spacing-xs);
+        }
+
+        .form-field__wrapper {
+            position: relative;
+            display: flex;
+            align-items: center;
+        }
+
+        .field__icon {
+            position: absolute;
+            left: var(--spacing-sm);
+            color: var(--color-text-light);
+            z-index: 1;
+        }
+
+        .field__icon--top {
+            top: var(--spacing-sm);
+            align-self: flex-start;
+        }
+
+        .form-field__input,
+        .form-field__textarea {
+            width: 100%;
+            padding: var(--spacing-sm) var(--spacing-sm) var(--spacing-sm) 2.5rem;
+            border: 2px solid var(--color-border);
+            border-radius: var(--border-radius-md);
+            font-family: inherit;
+            font-size: var(--font-size-base);
+            transition: all var(--transition-fast);
+            background: white;
+        }
+
+        .form-field__textarea {
+            resize: vertical;
+            min-height: 120px;
+        }
+
+        .form-field__input:focus,
+        .form-field__textarea:focus {
+            border-color: var(--color-primary);
+            outline: none;
+            box-shadow: 0 0 0 4px rgba(255,107,0,0.1);
+        }
+
+        .form-field__help {
+            margin-top: var(--spacing-xs);
+            font-size: var(--font-size-sm);
+            color: var(--color-text-light);
+        }
+
+        .form-fieldset {
+            border: 2px solid var(--color-border);
+            border-radius: var(--border-radius-md);
+            padding: var(--spacing-md);
+            margin: var(--spacing-md) 0;
+        }
+
+        .form-fieldset__legend {
+            padding: 0 var(--spacing-sm);
+            font-weight: 600;
+            color: var(--color-secondary);
+        }
+
+        .radio-group {
+            display: flex;
+            gap: var(--spacing-lg);
+            flex-wrap: wrap;
+        }
+
+        .radio-option {
+            display: flex;
+            align-items: center;
+            gap: var(--spacing-xs);
+        }
+
+        .radio-option__input {
+            width: 18px;
+            height: 18px;
+            accent-color: var(--color-primary);
+            cursor: pointer;
+        }
+
+        .form-checkbox {
+            display: flex;
+            align-items: center;
+            gap: var(--spacing-sm);
+            margin: var(--spacing-md) 0;
+            padding: var(--spacing-sm);
+            background: var(--gradient-light);
+            border-radius: var(--border-radius-md);
+        }
+
+        .form-checkbox__input {
+            width: 18px;
+            height: 18px;
+            accent-color: var(--color-primary);
+        }
+
+        .form-actions {
+            display: flex;
+            gap: var(--spacing-md);
+            margin-top: var(--spacing-lg);
+            flex-wrap: wrap;
+        }
+
+        .map-container {
+            margin-top: var(--spacing-xl);
+        }
+
+        .map-placeholder {
+            height: 300px;
+            background: var(--gradient-light);
+            border-radius: var(--border-radius-lg);
+            position: relative;
+            border: 1px solid var(--color-border);
+        }
+
+        .map-overlay {
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            background: rgba(0,0,0,0.05);
+        }
+
+        /* -------------------------------------------- */
+        /* FOOTER                                        */
+        /* -------------------------------------------- */
+        .site-footer {
+            background: var(--gradient-dark);
+            color: white;
+            padding: var(--spacing-2xl) 0 var(--spacing-lg);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .site-footer::before {
+            content: '';
+            position: absolute;
+            top: -50%;
+            right: -50%;
+            width: 200%;
+            height: 200%;
+            background: radial-gradient(circle, rgba(255,107,0,0.1) 0%, transparent 50%);
+            animation: rotate 30s linear infinite;
+        }
+
+        .footer-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: var(--spacing-lg);
+            position: relative;
+            z-index: 1;
+        }
+
+        .footer-col__title {
+            color: white;
+            margin-bottom: var(--spacing-md);
+            position: relative;
+            display: inline-block;
+            padding-bottom: var(--spacing-sm);
+        }
+
+        .footer-col__title::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 40px;
+            height: 2px;
+            background: var(--gradient-primary);
+        }
+
+        .footer-col__text {
+            color: rgba(255,255,255,0.7);
+            margin-bottom: var(--spacing-md);
+        }
+
+        .footer__social {
+            display: flex;
+            gap: var(--spacing-sm);
+        }
+
+        .social-link {
+            color: white;
+            opacity: 0.7;
+            transition: all var(--transition-fast);
+        }
+
+        .social-link:hover {
+            opacity: 1;
+            transform: translateY(-3px);
+        }
+
+        .footer-links__item {
+            color: rgba(255,255,255,0.7);
+            display: inline-block;
+            padding: var(--spacing-xs) 0;
+            position: relative;
+            padding-left: var(--spacing-md);
+            transition: all var(--transition-fast);
+        }
+
+        .footer-links__item::before {
+            content: '→';
+            position: absolute;
+            left: 0;
+            color: var(--color-primary);
+            opacity: 0;
+            transform: translateX(-10px);
+            transition: all var(--transition-fast);
+        }
+
+        .footer-links__item:hover {
+            color: white;
+            padding-left: var(--spacing-lg);
+        }
+
+        .footer-links__item:hover::before {
+            opacity: 1;
+            transform: translateX(0);
+        }
+
+        .footer__address {
+            font-style: normal;
+            color: rgba(255,255,255,0.7);
+            line-height: 1.8;
+        }
+
+        .footer__address a {
+            color: rgba(255,255,255,0.7);
+        }
+
+        .footer__address a:hover {
+            color: white;
+        }
+
+        .newsletter__form {
+            display: flex;
+            gap: var(--spacing-xs);
+            margin-top: var(--spacing-sm);
+        }
+
+        .newsletter__input {
+            flex: 1;
+            padding: var(--spacing-sm);
+            border: none;
+            border-radius: var(--border-radius-md);
+            background: rgba(255,255,255,0.1);
+            color: white;
+        }
+
+        .newsletter__input::placeholder {
+            color: rgba(255,255,255,0.5);
+        }
+
+        .newsletter__button {
+            padding: var(--spacing-sm) var(--spacing-md);
+            background: var(--gradient-primary);
+            color: white;
+            border: none;
+            border-radius: var(--border-radius-md);
+            cursor: pointer;
+            transition: all var(--transition-fast);
+        }
+
+        .newsletter__button:hover {
+            transform: translateX(2px);
+        }
+
+        .footer-bottom {
+            margin-top: var(--spacing-xl);
+            padding-top: var(--spacing-lg);
+            border-top: 1px solid rgba(255,255,255,0.1);
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: var(--spacing-md);
+            position: relative;
+            z-index: 1;
+        }
+
+        .footer-bottom__legal {
+            display: flex;
+            gap: var(--spacing-lg);
+            align-items: center;
+            flex-wrap: wrap;
+        }
+
+        .footer-bottom__legal p {
+            margin: 0;
+            color: rgba(255,255,255,0.7);
+            font-size: var(--font-size-sm);
+        }
+
+        .legal-links {
+            display: flex;
+            gap: var(--spacing-md);
+        }
+
+        .legal-links a {
+            color: rgba(255,255,255,0.7);
+            font-size: var(--font-size-sm);
+        }
+
+        .legal-links a:hover {
+            color: white;
+        }
+
+        .footer-bottom__payment {
+            color: rgba(255,255,255,0.7);
+            font-size: var(--font-size-sm);
+        }
+
+        /* -------------------------------------------- */
+        /* UTILIDADES                                    */
+        /* -------------------------------------------- */
+        .sr-only {
+            position: absolute;
+            width: 1px;
+            height: 1px;
+            padding: 0;
+            margin: -1px;
+            overflow: hidden;
+            clip: rect(0, 0, 0, 0);
+            border: 0;
+        }
+
+        .hidden {
+            display: none !important;
+        }
+
+        :focus-visible {
+            outline: 3px solid var(--color-primary);
+            outline-offset: 2px;
+        }
+
+        ::selection {
+            background: var(--color-primary);
+            color: white;
+        }
+
+        ::-webkit-scrollbar {
+            width: 10px;
+        }
+
+        ::-webkit-scrollbar-track {
+            background: #f1f1f1;
+        }
+
+        ::-webkit-scrollbar-thumb {
+            background: var(--gradient-primary);
+            border-radius: var(--border-radius-full);
+        }
+
+        ::-webkit-scrollbar-thumb:hover {
+            background: var(--gradient-primary);
+        }
+
+        /* -------------------------------------------- */
+        /* ANIMATIONS                                    */
+        /* -------------------------------------------- */
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        @keyframes fadeInLeft {
+            from {
+                opacity: 0;
+                transform: translateX(-30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateX(0);
+            }
+        }
+
+        @keyframes fadeInRight {
+            from {
+                opacity: 0;
+                transform: translateX(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateX(0);
+            }
+        }
+
+        @keyframes scaleIn {
+            from {
+                opacity: 0;
+                transform: scale(0.9);
+            }
+            to {
+                opacity: 1;
+                transform: scale(1);
+            }
+        }
+
+        .hero__content {
+            animation: fadeInUp 1s ease;
+        }
+
+        .hero__image {
+            animation: fadeInRight 1s ease 0.2s both;
+        }
+
+        .category-card {
+            animation: scaleIn 0.6s ease backwards;
+        }
+
+        .category-card:nth-child(1) { animation-delay: 0.1s; }
+        .category-card:nth-child(2) { animation-delay: 0.2s; }
+        .category-card:nth-child(3) { animation-delay: 0.3s; }
+        .category-card:nth-child(4) { animation-delay: 0.4s; }
+
+        @media (prefers-reduced-motion: reduce) {
+            *,
+            *::before,
+            *::after {
+                animation-duration: 0.01ms !important;
+                animation-iteration-count: 1 !important;
+                transition-duration: 0.01ms !important;
+                scroll-behavior: auto !important;
+            }
+        }
+
+        /* -------------------------------------------- */
+        /* RESPONSIVE                                    */
+        /* -------------------------------------------- */
+
+        @media (max-width: 992px) {
+            h1 { font-size: var(--font-size-4xl); }
+            h2 { font-size: var(--font-size-3xl); }
+            
+            .hero__container {
+                flex-direction: column;
+                text-align: center;
+            }
+            
+            .hero__subtitle {
+                margin: 0 auto var(--spacing-lg);
+            }
+            
+            .hero__cta,
+            .hero__badges {
+                justify-content: center;
+            }
+            
+            .categories__grid,
+            .products__grid,
+            .value-prop__grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+            
+            .gallery-grid {
+                grid-template-columns: repeat(3, 1fr);
+            }
+            
+            .gallery-item--large {
+                grid-column: span 1;
+                grid-row: span 1;
+            }
+            
+            .gallery-item--wide {
+                grid-column: span 2;
+            }
+            
+            .footer-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+
+        @media (max-width: 768px) {
+            h1 { font-size: var(--font-size-3xl); }
+            h2 { font-size: var(--font-size-2xl); }
+            
+            .nav__menu {
+                display: none;
+            }
+            
+            .nav__toggle {
+                display: block;
+            }
+            
+            .hero__badges {
+                flex-direction: column;
+                align-items: center;
+            }
+            
+            .badge {
+                width: 100%;
+                justify-content: center;
+            }
+            
+            .categories__grid,
+            .products__grid,
+            .value-prop__grid {
+                grid-template-columns: 1fr;
+            }
+            
+            .gallery-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+            
+            .gallery-item--wide {
+                grid-column: span 2;
+            }
+            
+            .contact-wrapper {
+                grid-template-columns: 1fr;
+            }
+            
+            .form-actions {
+                flex-direction: column;
+            }
+            
+            .footer-bottom {
+                flex-direction: column;
+                text-align: center;
+            }
+            
+            .footer-bottom__legal {
+                flex-direction: column;
+            }
+            
+            .legal-links {
+                flex-wrap: wrap;
+                justify-content: center;
+            }
+            
+            .table-note {
+                display: block;
+            }
+        }
+
+        @media (max-width: 480px) {
+            h1 { font-size: var(--font-size-2xl); }
+            h2 { font-size: var(--font-size-xl); }
+            
+            .gallery-grid {
+                grid-template-columns: 1fr;
+            }
+            
+            .gallery-item--wide {
+                grid-column: span 1;
+            }
+            
+            .gallery-item__caption {
+                transform: translateY(0);
+                background: linear-gradient(to top, rgba(0,0,0,0.9), rgba(0,0,0,0.5));
+            }
+            
+            .metadata__info {
+                flex-direction: column;
+                gap: var(--spacing-xs);
+            }
+            
+            .radio-group {
+                flex-direction: column;
+            }
+            
+            .footer-grid {
+                grid-template-columns: 1fr;
+            }
+            
+            .info-card {
+                flex-direction: column;
+                text-align: center;
+            }
+            
+            .info-card__icon {
+                margin: 0 auto;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- ============================================ -->
+    <!-- HEADER - Navegación principal                -->
+    <!-- ============================================ -->
+    <header class="site-header">
+        <div class="top-bar">
+            <div class="container">
+                <p class="top-bar__info">📞 Atención al cliente: 900 123 456 | ✉️ info@motosportpro.com</p>
+                <div class="top-bar__user">
+                    <a href="#" class="top-bar__link">Mi cuenta</a>
+                    <a href="#" class="top-bar__link">Carrito (0)</a>
+                </div>
+            </div>
+        </div>
+
+        <div class="main-nav">
+            <div class="container">
+                <div class="logo">
+                    <a href="/" class="logo__link">
+                        <span class="logo__text">MotoSport Pro</span>
+                    </a>
+                </div>
+
+                <nav class="nav">
+                    <button class="nav__toggle" aria-label="Abrir menú">
+                        <span class="nav__toggle-bar"></span>
+                        <span class="nav__toggle-bar"></span>
+                        <span class="nav__toggle-bar"></span>
+                    </button>
+                    
+                    <ul class="nav__menu">
+                        <li class="nav__item">
+                            <a href="/" class="nav__link nav__link--active">Inicio</a>
+                        </li>
+                        <li class="nav__item">
+                            <a href="#" class="nav__link">Productos</a>
+                            <ul class="nav__submenu">
+                                <li><a href="#" class="nav__sublink">Cascos</a></li>
+                                <li><a href="#" class="nav__sublink">Chaquetas</a></li>
+                                <li><a href="#" class="nav__sublink">Guantes</a></li>
+                                <li><a href="#" class="nav__sublink">Botas</a></li>
+                            </ul>
+                        </li>
+                        <li class="nav__item">
+                            <a href="#" class="nav__link">Ofertas</a>
+                        </li>
+                        <li class="nav__item">
+                            <a href="#" class="nav__link">Nosotros</a>
+                        </li>
+                        <li class="nav__item">
+                            <a href="#contacto" class="nav__link">Contacto</a>
+                        </li>
+                    </ul>
+                </nav>
+
+                <div class="search">
+                    <form class="search__form">
+                        <input type="text" class="search__input" placeholder="Buscar productos...">
+                        <button type="submit" class="search__button">🔍</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- ======================================== -->
+    <!-- CONTENIDO PRINCIPAL - PÁGINA DE INICIO  -->
+    <!-- ======================================== -->
+    <main class="main-content">
+        
+        <!-- ==================================== -->
+        <!-- HERO SECTION                          -->
+        <!-- ==================================== -->
+        <section class="hero">
+            <div class="hero__container">
+                <div class="hero__content">
+                    <h1 class="hero__title">
+                        Equipamiento Profesional para <span class="hero__title--highlight">Motociclistas</span>
+                    </h1>
+                    
+                    <p class="hero__subtitle">
+                        Descubre la mejor selección de cascos, chaquetas y accesorios de las marcas más prestigiosas. 
+                        Seguridad y estilo en cada kilómetro.
+                    </p>
+                    
+                    <div class="hero__cta">
+                        <a href="#" class="btn btn--primary">
+                            <span class="btn__text">Ver colección completa</span>
+                            <span class="btn__icon">→</span>
+                        </a>
+                        <a href="#" class="btn btn--secondary">
+                            <span class="btn__text">Ofertas especiales</span>
+                        </a>
+                    </div>
+                    
+                    <div class="hero__badges">
+                        <div class="badge">
+                            <span class="badge__icon">✓</span>
+                            <span class="badge__text">Envío gratis +50€</span>
+                        </div>
+                        <div class="badge">
+                            <span class="badge__icon">✓</span>
+                            <span class="badge__text">Devolución 30 días</span>
+                        </div>
+                        <div class="badge">
+                            <span class="badge__icon">✓</span>
+                            <span class="badge__text">Pago seguro</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="hero__image">
+                    <img src="img1.jpg"
+                         class="hero__img">
+                </div>
+            </div>
+        </section>
+
+        <!-- ==================================== -->
+        <!-- CATEGORÍAS                             -->
+        <!-- ==================================== -->
+        <section class="categories">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-header__title">
+                        Equipamiento por categorías
+                    </h2>
+                    <p class="section-header__subtitle">
+                        Todo lo que necesitas para tu moto, organizado por categorías. 
+                        Calidad y seguridad garantizada.
+                    </p>
+                </div>
+
+                <div class="categories__grid">
+                    <article class="category-card">
+                        <div class="category-card__image-wrapper">
+                            <img src="img2.jpg"
+                                 alt="Casco de moto integral"
+                                 class="category-card__image"
+                                 loading="lazy">
+                        </div>
+                        <div class="category-card__content">
+                            <h3 class="category-card__title">Cascos</h3>
+                            <p class="category-card__description">
+                                Integrales, modulares, jet. Máxima protección.
+                            </p>
+                            <a href="#" class="category-card__link">
+                                Ver cascos <span class="link__arrow">→</span>
+                            </a>
+                        </div>
+                    </article>
+
+                    <article class="category-card">
+                        <div class="category-card__image-wrapper">
+                            <img src="img11.jpg"
+                                 alt="Chaqueta de moto"
+                                 class="category-card__image"
+                                 loading="lazy">
+                        </div>
+                        <div class="category-card__content">
+                            <h3 class="category-card__title">Chaquetas</h3>
+                            <p class="category-card__description">
+                                Cuero, textile, impermeables. Protección y estilo.
+                            </p>
+                            <a href="#" class="category-card__link">
+                                Ver chaquetas <span class="link__arrow">→</span>
+                            </a>
+                        </div>
+                    </article>
+
+                    <article class="category-card">
+                        <div class="category-card__image-wrapper">
+                            <img src="img9.jpg"
+                                 alt="Guantes de moto"
+                                 class="category-card__image"
+                                 loading="lazy">
+                        </div>
+                        <div class="category-card__content">
+                            <h3 class="category-card__title">Guantes</h3>
+                            <p class="category-card__description">
+                                Verano, invierno, racing. Máximo agarre.
+                            </p>
+                            <a href="#" class="category-card__link">
+                                Ver guantes <span class="link__arrow">→</span>
+                            </a>
+                        </div>
+                    </article>
+
+                    <article class="category-card">
+                        <div class="category-card__image-wrapper">
+                            <img src="img10.jpg"
+                                 alt="Botas de moto"
+                                 class="category-card__image"
+                                 loading="lazy">
+                        </div>
+                        <div class="category-card__content">
+                            <h3 class="category-card__title">Botas</h3>
+                            <p class="category-card__description">
+                                Trail, carretera, urbanas. Protección total.
+                            </p>
+                            <a href="#" class="category-card__link">
+                                Ver botas <span class="link__arrow">→</span>
+                            </a>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==================================== -->
+        <!-- PRODUCTOS DESTACADOS                   -->
+        <!-- ==================================== -->
+        <section class="featured-products">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-header__title">
+                        Productos destacados de la semana
+                    </h2>
+                    <p class="section-header__subtitle">
+                        Lo más vendido en nuestra tienda online.
+                    </p>
+                </div>
+
+                <div class="products__grid">
+                    <article class="product-card">
+                        <div class="product-card__badge">Oferta</div>
+                        <div class="product-card__image-wrapper">
+                            <img src="img6.jpg"
+                                 alt="Casco integral deportivo"
+                                 class="product-card__image"
+                                 loading="lazy">
+                        </div>
+                        <div class="product-card__content">
+                            <h3 class="product-card__title">Casco Integral Deportivo</h3>
+                            <div class="product-card__rating">
+                                <span class="rating__stars">★★★★★</span>
+                                <span class="rating__count">(45)</span>
+                            </div>
+                            <div class="product-card__price">
+                                <span class="price__current">299,99 €</span>
+                                <span class="price__old">349,99 €</span>
+                            </div>
+                            <button class="btn btn--add-to-cart">Añadir al carrito</button>
+                        </div>
+                    </article>
+
+                    <article class="product-card">
+                        <div class="product-card__image-wrapper">
+                            <img src="img3.jpg"
+                                 alt="Chaqueta de cuero"
+                                 class="product-card__image"
+                                 loading="lazy">
+                        </div>
+                        <div class="product-card__content">
+                            <h3 class="product-card__title">Chaqueta de Cuero Premium</h3>
+                            <div class="product-card__rating">
+                                <span class="rating__stars">★★★★★</span>
+                                <span class="rating__count">(32)</span>
+                            </div>
+                            <div class="product-card__price">
+                                <span class="price__current">249,99 €</span>
+                            </div>
+                            <button class="btn btn--add-to-cart">Añadir al carrito</button>
+                        </div>
+                    </article>
+
+                    <article class="product-card">
+                        <div class="product-card__badge product-card__badge--new">Nuevo</div>
+                        <div class="product-card__image-wrapper">
+                            <img src="img7.jpg"
+                                 alt="Guantes tácticos"
+                                 class="product-card__image"
+                                 loading="lazy">
+                        </div>
+                        <div class="product-card__content">
+                            <h3 class="product-card__title">Guantes Tácticos Pro</h3>
+                            <div class="product-card__rating">
+                                <span class="rating__stars">★★★★☆</span>
+                                <span class="rating__count">(78)</span>
+                            </div>
+                            <div class="product-card__price">
+                                <span class="price__current">79,99 €</span>
+                            </div>
+                            <button class="btn btn--add-to-cart">Añadir al carrito</button>
+                        </div>
+                    </article>
+
+                    <article class="product-card">
+                        <div class="product-card__image-wrapper">
+                            <img src="img12.webp"
+                                 alt="Botas de racing"
+                                 class="product-card__image"
+                                 loading="lazy">
+                        </div>
+                        <div class="product-card__content">
+                            <h3 class="product-card__title">Botas Racing Carbono</h3>
+                            <div class="product-card__rating">
+                                <span class="rating__stars">★★★★☆</span>
+                                <span class="rating__count">(23)</span>
+                            </div>
+                            <div class="product-card__price">
+                                <span class="price__current">189,99 €</span>
+                            </div>
+                            <button class="btn btn--add-to-cart">Añadir al carrito</button>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- ============================================ -->
+        <!-- TABLA DE PRODUCTOS                            -->
+        <!-- ============================================ -->
+        <section class="featured-table-section">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-header__title">
+                        Productos destacados - Comparativa rápida
+                    </h2>
+                    <p class="section-header__subtitle">
+                        Los artículos más vendidos de la temporada.
+                    </p>
+                </div>
+
+                <div class="table-responsive">
+                    <table class="products-table">
+                        <caption class="products-table__caption">
+                            Tabla comparativa de productos destacados
+                        </caption>
+                        
+                        <thead class="products-table__head">
+                            <tr>
+                                <th class="products-table__header">Producto</th>
+                                <th class="products-table__header">Categoría</th>
+                                <th class="products-table__header">Precio</th>
+                                <th class="products-table__header">Disponibilidad</th>
+                            </tr>
+                        </thead>
+                        
+                        <tbody>
+                            <tr class="products-table__row">
+                                <td class="products-table__cell">
+                                    <div class="product-info">
+                                        <strong>Casco Integral AGV K6</strong>
+                                        <span class="product-info__sku">REF: AGV-K6-2024</span>
+                                    </div>
+                                </td>
+                                <td class="products-table__cell">
+                                    <span class="category-badge category-badge--helmets">Cascos</span>
+                                </td>
+                                <td class="products-table__cell">
+                                    <span class="price-highlight">329,99 €</span>
+                                </td>
+                                <td class="products-table__cell">
+                                    <span class="stock-badge stock-badge--in">En stock</span>
+                                </td>
+                            </tr>
+                            
+                            <tr class="products-table__row">
+                                <td class="products-table__cell">
+                                    <div class="product-info">
+                                        <strong>Chaqueta de Cuero Dainese</strong>
+                                        <span class="product-info__sku">REF: DAI-CU-230</span>
+                                    </div>
+                                </td>
+                                <td class="products-table__cell">
+                                    <span class="category-badge category-badge--jackets">Chaquetas</span>
+                                </td>
+                                <td class="products-table__cell">
+                                    <span class="price-highlight">449,50 €</span>
+                                </td>
+                                <td class="products-table__cell">
+                                    <span class="stock-badge stock-badge--limited">Últimas</span>
+                                </td>
+                            </tr>
+                            
+                            <tr class="products-table__row">
+                                <td class="products-table__cell">
+                                    <div class="product-info">
+                                        <strong>Guantes Alpinestars SP-8</strong>
+                                        <span class="product-info__sku">REF: ALP-GT-8</span>
+                                    </div>
+                                </td>
+                                <td class="products-table__cell">
+                                    <span class="category-badge category-badge--gloves">Guantes</span>
+                                </td>
+                                <td class="products-table__cell">
+                                    <span class="price-highlight">89,95 €</span>
+                                </td>
+                                <td class="products-table__cell">
+                                    <span class="stock-badge stock-badge--in">En stock</span>
+                                </td>
+                            </tr>
+                            
+                            <tr class="products-table__row products-table__row--highlight">
+                                <td class="products-table__cell">
+                                    <div class="product-info">
+                                        <strong>Mochila Kriega R20</strong>
+                                        <span class="product-info__sku">REF: KRI-R20</span>
+                                    </div>
+                                </td>
+                                <td class="products-table__cell">
+                                    <span class="category-badge category-badge--accessories">Accesorios</span>
+                                </td>
+                                <td class="products-table__cell">
+                                    <span class="price-highlight">139,90 €</span>
+                                </td>
+                                <td class="products-table__cell">
+                                    <span class="stock-badge stock-badge--in">En stock</span>
+                                </td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+                
+                <p class="table-note">
+                    <span class="note__icon">📱</span>
+                    Desliza horizontalmente para ver la tabla completa
+                </p>
+            </div>
+        </section>
+
+        <!-- ==================================== -->
+        <!-- VALUE PROPOSITION                      -->
+        <!-- ==================================== -->
+        <section class="value-prop">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-header__title">
+                        ¿Por qué elegir MotoSport Pro?
+                    </h2>
+                    <p class="section-header__subtitle">
+                        Más de 10 años equipando a motoristas.
+                    </p>
+                </div>
+
+                <div class="value-prop__grid">
+                    <div class="value-card">
+                        <div class="value-card__icon">🏍️</div>
+                        <h3 class="value-card__title">Asesoramiento experto</h3>
+                        <p class="value-card__text">
+                            Nuestro equipo está formado por motoristas.
+                        </p>
+                    </div>
+
+                    <div class="value-card">
+                        <div class="value-card__icon">⭐</div>
+                        <h3 class="value-card__title">Calidad garantizada</h3>
+                        <p class="value-card__text">
+                            Solo las mejores marcas certificadas.
+                        </p>
+                    </div>
+
+                    <div class="value-card">
+                        <div class="value-card__icon">🚚</div>
+                        <h3 class="value-card__title">Envío rápido</h3>
+                        <p class="value-card__text">
+                            Entregas en 24/48h y gratis +50€.
+                        </p>
+                    </div>
+
+                    <div class="value-card">
+                        <div class="value-card__icon">🔄</div>
+                        <h3 class="value-card__title">Devoluciones fáciles</h3>
+                        <p class="value-card__text">
+                            30 días para devolver tu compra.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==================================== -->
+        <!-- MULTIMEDIA SECTION                     -->
+        <!-- ==================================== -->
+        <section class="multimedia-section">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-header__title">
+                        Vive la experiencia <span class="text-highlight">MotoSport Pro</span>
+                    </h2>
+                    <p class="section-header__subtitle">
+                        Galería y vídeo promocional de nuestros productos.
+                    </p>
+                </div>
+
+                <div class="gallery-grid">
+                    <figure class="gallery-item gallery-item--large">
+                        <div class="gallery-item__image-wrapper">
+                            <img src="img8.jpg"
+                                 alt="Casco premium"
+                                 class="gallery-item__image">
+                        </div>
+                        <figcaption class="gallery-item__caption">
+                            <strong class="caption__title">Casco AGV</strong>
+                            <span class="caption__text">Tecnología MotoGP</span>
+                        </figcaption>
+                    </figure>
+
+                    <figure class="gallery-item">
+                        <div class="gallery-item__image-wrapper">
+                            <img src="img13.webp"
+                                 alt="Chaqueta racing"
+                                 class="gallery-item__image">
+                        </div>
+                        <figcaption class="gallery-item__caption">
+                            <strong class="caption__title">Chaqueta Dainese</strong>
+                            <span class="caption__text">Cuero con protectores</span>
+                        </figcaption>
+                    </figure>
+
+                    <figure class="gallery-item">
+                        <div class="gallery-item__image-wrapper">
+                            <img src="img5.jpg"
+                                 alt="Guantes profesionales"
+                                 class="gallery-item__image">
+                        </div>
+                        <figcaption class="gallery-item__caption">
+                            <strong class="caption__title">Guantes Alpinestars</strong>
+                            <span class="caption__text">Máximo agarre</span>
+                        </figcaption>
+                    </figure>
+                </div>
+
+        </section>
+
+        <!-- ============================================ -->
+        <!-- CONTACT SECTION                               -->
+        <!-- ============================================ -->
+        <section class="contact-section" id="contacto">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-header__title">
+                        ¿Tienes alguna pregunta?
+                    </h2>
+                    <p class="section-header__subtitle">
+                        Estamos aquí para ayudarte.
+                        <span class="subtitle__note">Campos con * son obligatorios.</span>
+                    </p>
+                </div>
+
+                <div class="contact-wrapper">
+                    <div class="contact-info">
+                        <h3 class="contact-info__title">Información de contacto</h3>
+                        
+                        <div class="info-cards">
+                            <div class="info-card">
+                                <div class="info-card__icon">📞</div>
+                                <div class="info-card__content">
+                                    <h4 class="info-card__title">Teléfono</h4>
+                                    <p class="info-card__text">
+                                        <a href="tel:+34900123456">900 123 456</a>
+                                    </p>
+                                </div>
+                            </div>
+
+                            <div class="info-card">
+                                <div class="info-card__icon">✉️</div>
+                                <div class="info-card__content">
+                                    <h4 class="info-card__title">Email</h4>
+                                    <p class="info-card__text">
+                                        <a href="mailto:info@motosportpro.com">info@motosportpro.com</a>
+                                    </p>
+                                </div>
+                            </div>
+
+                            <div class="info-card">
+                                <div class="info-card__icon">📍</div>
+                                <div class="info-card__content">
+                                    <h4 class="info-card__title">Dirección</h4>
+                                    <address>
+                                        Calle Mirlos 153, Lima<br>
+                                        28001 Perú
+                                    </address>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="contact-form-container">
+                        <form class="contact-form" id="contact-form">
+                            <div class="form-field">
+                                <label class="form-field__label">
+                                    Nombre completo <span class="label__required">*</span>
+                                </label>
+                                <div class="form-field__wrapper">
+                                    <span class="field__icon">👤</span>
+                                    <input type="text" class="form-field__input" placeholder="Ej: Juan Pérez" required>
+                                </div>
+                            </div>
+
+                            <div class="form-field">
+                                <label class="form-field__label">
+                                    Email <span class="label__required">*</span>
+                                </label>
+                                <div class="form-field__wrapper">
+                                    <span class="field__icon">📧</span>
+                                    <input type="email" class="form-field__input" placeholder="ejemplo@correo.com" required>
+                                </div>
+                            </div>
+
+                            <div class="form-field">
+                                <label class="form-field__label">
+                                    Mensaje <span class="label__required">*</span>
+                                </label>
+                                <div class="form-field__wrapper">
+                                    <span class="field__icon field__icon--top">💬</span>
+                                    <textarea class="form-field__textarea" rows="5" required></textarea>
+                                </div>
+                            </div>
+
+                            <div class="form-checkbox">
+                                <input type="checkbox" id="privacy" class="form-checkbox__input" required>
+                                <label for="privacy">Acepto la política de privacidad</label>
+                            </div>
+
+                            <div class="form-actions">
+                                <button type="submit" class="btn btn--primary btn--large">
+                                    Enviar mensaje →
+                                </button>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- ============================================ -->
+    <!-- FOOTER                                        -->
+    <!-- ============================================ -->
+    <footer class="site-footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <h3 class="footer-col__title">MotoSport Pro</h3>
+                    <p class="footer-col__text">Tu tienda especializada en artículos para motociclistas.</p>
+                    <div class="footer__social">
+                        <a href="#" class="social-link">📘</a>
+                        <a href="#" class="social-link">📷</a>
+                        <a href="#" class="social-link">🐦</a>
+                    </div>
+                </div>
+
+                <div class="footer-col">
+                    <h3 class="footer-col__title">Enlaces rápidos</h3>
+                    <ul class="footer-links">
+                        <li><a href="#" class="footer-links__item">Sobre nosotros</a></li>
+                        <li><a href="#contacto" class="footer-links__item">Contacto</a></li>
+                        <li><a href="#" class="footer-links__item">Blog</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h3 class="footer-col__title">Categorías</h3>
+                    <ul class="footer-links">
+                        <li><a href="#" class="footer-links__item">Cascos</a></li>
+                        <li><a href="#" class="footer-links__item">Chaquetas</a></li>
+                        <li><a href="#" class="footer-links__item">Guantes</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h3 class="footer-col__title">Newsletter</h3>
+                    <div class="newsletter">
+                        <form class="newsletter__form">
+                            <input type="email" class="newsletter__input" placeholder="Tu email">
+                            <button type="submit" class="newsletter__button">Suscribirse</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <div class="footer-bottom__legal">
+                    <p>&copy; 2024 MotoSport Pro. Todos los derechos reservados.</p>
+                    <ul class="legal-links">
+                        <li><a href="#">Aviso Legal</a></li>
+                        <li><a href="#">Privacidad</a></li>
+                        <li><a href="#">Cookies</a></li>
+                    </ul>
+                </div>
+                <div class="footer-bottom__payment">
+                    💳 Visa | Mastercard | PayPal
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript -->
+    <script>
+        // Funcionalidades básicas
+        document.addEventListener('DOMContentLoaded', function() {
+            
+            // Menú móvil
+            const toggleBtn = document.querySelector('.nav__toggle');
+            const navMenu = document.querySelector('.nav__menu');
+            
+            if (toggleBtn && navMenu) {
+                toggleBtn.addEventListener('click', function() {
+                    if (navMenu.style.display === 'flex') {
+                        navMenu.style.display = 'none';
+                    } else {
+                        navMenu.style.display = 'flex';
+                    }
+                });
+            }
+            
+            // Botones de añadir al carrito
+            const addToCartButtons = document.querySelectorAll('.btn--add-to-cart');
+            
+            addToCartButtons.forEach(button => {
+                button.addEventListener('click', function(e) {
+                    e.preventDefault();
+                    const originalText = this.textContent;
+                    this.textContent = '✓ Añadido';
+                    this.style.background = '#4CAF50';
+                    
+                    setTimeout(() => {
+                        this.textContent = originalText;
+                        this.style.background = '';
+                    }, 2000);
+                });
+            });
+            
+            // Formulario de contacto
+            const contactForm = document.getElementById('contact-form');
+            
+            if (contactForm) {
+                contactForm.addEventListener('submit', function(e) {
+                    e.preventDefault();
+                    alert('¡Mensaje enviado correctamente!');
+                    this.reset();
+                });
+            }
+            
+            // Newsletter
+            const newsletterForm = document.querySelector('.newsletter__form');
+            
+            if (newsletterForm) {
+                newsletterForm.addEventListener('submit', function(e) {
+                    e.preventDefault();
+                    const input = this.querySelector('input');
+                    if (input.value.includes('@')) {
+                        alert('¡Gracias por suscribirte!');
+                        input.value = '';
+                    } else {
+                        alert('Email inválido');
+                    }
+                });
+            }
+        });
+    </script>
+</body>
+</html>
+
+<script>
+    // ============================================
+    // CARRITO DE COMPRAS - Funcionalidad completa
+    // ============================================
+    
+    // Clase Carrito para manejar toda la lógica
+    class CarritoCompras {
+        constructor() {
+            this.productos = [];
+            this.total = 0;
+            this.impuesto = 0.21; // 21% IVA
+            this.cargarDelLocalStorage();
+        }
+
+        // Agregar producto al carrito
+        agregarProducto(producto) {
+            // Buscar si el producto ya existe
+            const existente = this.productos.find(p => p.id === producto.id);
+            
+            if (existente) {
+                existente.cantidad += 1;
+                this.mostrarNotificacion(`✓ ${producto.nombre} - Cantidad actualizada`, 'success');
+            } else {
+                producto.cantidad = 1;
+                this.productos.push(producto);
+                this.mostrarNotificacion(`✓ ${producto.nombre} añadido al carrito`, 'success');
+            }
+            
+            this.actualizarTotal();
+            this.guardarEnLocalStorage();
+            this.actualizarContadorCarrito();
+            this.mostrarCarritoFlotante();
+        }
+
+        // Eliminar producto del carrito
+        eliminarProducto(id) {
+            const producto = this.productos.find(p => p.id === id);
+            if (producto) {
+                this.productos = this.productos.filter(p => p.id !== id);
+                this.mostrarNotificación(`✗ ${producto.nombre} eliminado del carrito`, 'error');
+            }
+            this.actualizarTotal();
+            this.guardarEnLocalStorage();
+            this.actualizarContadorCarrito();
+            this.mostrarCarritoFlotante();
+        }
+
+        // Actualizar cantidad
+        actualizarCantidad(id, nuevaCantidad) {
+            const producto = this.productos.find(p => p.id === id);
+            if (producto && nuevaCantidad > 0) {
+                producto.cantidad = nuevaCantidad;
+            } else if (producto && nuevaCantidad <= 0) {
+                this.eliminarProducto(id);
+            }
+            this.actualizarTotal();
+            this.guardarEnLocalStorage();
+            this.actualizarContadorCarrito();
+            this.mostrarCarritoFlotante();
+        }
+
+        // Calcular total
+        actualizarTotal() {
+            this.total = this.productos.reduce((sum, p) => sum + (p.precio * p.cantidad), 0);
+        }
+
+        // Calcular subtotal
+        getSubtotal() {
+            return this.total;
+        }
+
+        // Calcular impuestos
+        getImpuestos() {
+            return this.total * this.impuesto;
+        }
+
+        // Calcular total con impuestos
+        getTotalConImpuestos() {
+            return this.total * (1 + this.impuesto);
+        }
+
+        // Guardar en localStorage
+        guardarEnLocalStorage() {
+            localStorage.setItem('motoSportCarrito', JSON.stringify(this.productos));
+        }
+
+        // Cargar de localStorage
+        cargarDelLocalStorage() {
+            const guardado = localStorage.getItem('motoSportCarrito');
+            if (guardado) {
+                try {
+                    this.productos = JSON.parse(guardado);
+                    this.actualizarTotal();
+                } catch (e) {
+                    console.error('Error cargando carrito');
+                    this.productos = [];
+                }
+            }
+        }
+
+        // Vaciar carrito
+        vaciarCarrito() {
+            this.productos = [];
+            this.total = 0;
+            this.guardarEnLocalStorage();
+            this.actualizarContadorCarrito();
+            this.mostrarCarritoFlotante();
+            this.mostrarNotificacion('🗑️ Carrito vaciado', 'info');
+        }
+
+        // Actualizar contador en el header
+        actualizarContadorCarrito() {
+            const contador = document.querySelector('.top-bar__link[href*="carrito"]');
+            if (contador) {
+                const cantidad = this.productos.reduce((sum, p) => sum + p.cantidad, 0);
+                contador.textContent = `Carrito (${cantidad})`;
+            }
+        }
+
+        // Mostrar notificación
+        mostrarNotificacion(mensaje, tipo = 'info') {
+            const notificacion = document.createElement('div');
+            notificacion.className = `notificacion notificacion--${tipo}`;
+            notificacion.textContent = mensaje;
+            notificacion.style.cssText = `
+                position: fixed;
+                top: 20px;
+                right: 20px;
+                padding: 15px 25px;
+                background: ${tipo === 'success' ? '#4CAF50' : tipo === 'error' ? '#f44336' : '#2196F3'};
+                color: white;
+                border-radius: 8px;
+                box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+                z-index: 10000;
+                animation: slideIn 0.3s ease;
+                font-weight: 500;
+            `;
+            
+            document.body.appendChild(notificacion);
+            
+            setTimeout(() => {
+                notificacion.style.animation = 'slideOut 0.3s ease';
+                setTimeout(() => notificacion.remove(), 300);
+            }, 3000);
+        }
+
+        // Mostrar carrito flotante
+        mostrarCarritoFlotante() {
+            let carritoPanel = document.getElementById('carrito-flotante');
+            
+            if (!carritoPanel) {
+                carritoPanel = document.createElement('div');
+                carritoPanel.id = 'carrito-flotante';
+                carritoPanel.className = 'carrito-flotante';
+                document.body.appendChild(carritoPanel);
+            }
+            
+            if (this.productos.length === 0) {
+                carritoPanel.innerHTML = `
+                    <div class="carrito-header">
+                        <h3>🛒 Tu Carrito</h3>
+                        <button class="cerrar-carrito">✕</button>
+                    </div>
+                    <div class="carrito-vacio">
+                        <p>Tu carrito está vacío</p>
+                        <p style="font-size: 0.9rem; color: #666;">¡Explora nuestros productos!</p>
+                    </div>
+                `;
+            } else {
+                const productosHTML = this.productos.map(p => `
+                    <div class="carrito-item" data-id="${p.id}">
+                        <img src="${p.imagen}" alt="${p.nombre}" style="width: 50px; height: 50px; object-fit: cover; border-radius: 4px;">
+                        <div class="item-info">
+                            <h4>${p.nombre}</h4>
+                            <p class="item-precio">${p.precio.toFixed(2)}€</p>
+                            <div class="item-cantidad">
+                                <button class="btn-cantidad menos" data-id="${p.id}">-</button>
+                                <span>${p.cantidad}</span>
+                                <button class="btn-cantidad mas" data-id="${p.id}">+</button>
+                            </div>
+                        </div>
+                        <button class="btn-eliminar" data-id="${p.id}">🗑️</button>
+                    </div>
+                `).join('');
+                
+                carritoPanel.innerHTML = `
+                    <div class="carrito-header">
+                        <h3>🛒 Tu Carrito (${this.productos.reduce((sum, p) => sum + p.cantidad, 0)} productos)</h3>
+                        <button class="cerrar-carrito">✕</button>
+                    </div>
+                    <div class="carrito-items">
+                        ${productosHTML}
+                    </div>
+                    <div class="carrito-totales">
+                        <div class="total-linea">
+                            <span>Subtotal:</span>
+                            <span>${this.getSubtotal().toFixed(2)}€</span>
+                        </div>
+                        <div class="total-linea">
+                            <span>IVA (21%):</span>
+                            <span>${this.getImpuestos().toFixed(2)}€</span>
+                        </div>
+                        <div class="total-linea total-final">
+                            <span>Total:</span>
+                            <span>${this.getTotalConImpuestos().toFixed(2)}€</span>
+                        </div>
+                        <button class="btn-comprar">Proceder al pago</button>
+                        <button class="btn-vaciar">Vaciar carrito</button>
+                    </div>
+                `;
+            }
+            
+            // Agregar estilos del carrito flotante
+            this.agregarEstilosCarrito();
+            
+            // Event listeners del carrito flotante
+            carritoPanel.querySelector('.cerrar-carrito')?.addEventListener('click', () => {
+                carritoPanel.classList.remove('visible');
+            });
+            
+            if (this.productos.length > 0) {
+                carritoPanel.querySelectorAll('.menos').forEach(btn => {
+                    btn.addEventListener('click', (e) => {
+                        const id = parseInt(e.target.dataset.id);
+                        const producto = this.productos.find(p => p.id === id);
+                        if (producto) {
+                            this.actualizarCantidad(id, producto.cantidad - 1);
+                        }
+                    });
+                });
+                
+                carritoPanel.querySelectorAll('.mas').forEach(btn => {
+                    btn.addEventListener('click', (e) => {
+                        const id = parseInt(e.target.dataset.id);
+                        const producto = this.productos.find(p => p.id === id);
+                        if (producto) {
+                            this.actualizarCantidad(id, producto.cantidad + 1);
+                        }
+                    });
+                });
+                
+                carritoPanel.querySelectorAll('.btn-eliminar').forEach(btn => {
+                    btn.addEventListener('click', (e) => {
+                        const id = parseInt(e.target.dataset.id);
+                        this.eliminarProducto(id);
+                    });
+                });
+                
+                carritoPanel.querySelector('.btn-vaciar')?.addEventListener('click', () => {
+                    this.vaciarCarrito();
+                });
+                
+                carritoPanel.querySelector('.btn-comprar')?.addEventListener('click', () => {
+                    this.procederPago();
+                });
+            }
+        }
+
+        // Proceder al pago
+        procederPago() {
+            const total = this.getTotalConImpuestos().toFixed(2);
+            this.mostrarNotificacion(`🛍️ Total a pagar: ${total}€. Redirigiendo...`, 'info');
+            setTimeout(() => {
+                alert(`Proceso de pago iniciado\nTotal: ${total}€\n\nEn una implementación real, aquí iría la pasarela de pago.`);
+            }, 1000);
+        }
+
+        // Agregar estilos del carrito flotante
+        agregarEstilosCarrito() {
+            if (document.getElementById('estilos-carrito')) return;
+            
+            const estilos = document.createElement('style');
+            estilos.id = 'estilos-carrito';
+            estilos.textContent = `
+                .carrito-flotante {
+                    position: fixed;
+                    top: 0;
+                    right: -400px;
+                    width: 380px;
+                    height: 100vh;
+                    background: white;
+                    box-shadow: -5px 0 25px rgba(0,0,0,0.15);
+                    z-index: 9999;
+                    transition: right 0.3s ease;
+                    display: flex;
+                    flex-direction: column;
+                    overflow-y: auto;
+                }
+                
+                .carrito-flotante.visible {
+                    right: 0;
+                }
+                
+                .carrito-header {
+                    padding: 20px;
+                    background: var(--gradient-primary);
+                    color: white;
+                    display: flex;
+                    justify-content: space-between;
+                    align-items: center;
+                }
+                
+                .carrito-header h3 {
+                    margin: 0;
+                    color: white;
+                }
+                
+                .cerrar-carrito {
+                    background: none;
+                    border: none;
+                    color: white;
+                    font-size: 20px;
+                    cursor: pointer;
+                }
+                
+                .carrito-vacio {
+                    padding: 40px 20px;
+                    text-align: center;
+                    color: #666;
+                }
+                
+                .carrito-items {
+                    flex: 1;
+                    overflow-y: auto;
+                    padding: 20px;
+                }
+                
+                .carrito-item {
+                    display: flex;
+                    gap: 15px;
+                    padding: 15px;
+                    border-bottom: 1px solid #eee;
+                    position: relative;
+                }
+                
+                .item-info {
+                    flex: 1;
+                }
+                
+                .item-info h4 {
+                    margin: 0 0 5px 0;
+                    font-size: 14px;
+                }
+                
+                .item-precio {
+                    color: var(--color-primary);
+                    font-weight: 600;
+                    margin: 0 0 10px 0;
+                }
+                
+                .item-cantidad {
+                    display: flex;
+                    align-items: center;
+                    gap: 10px;
+                }
+                
+                .btn-cantidad {
+                    width: 25px;
+                    height: 25px;
+                    border: 1px solid #ddd;
+                    background: white;
+                    border-radius: 4px;
+                    cursor: pointer;
+                    font-weight: bold;
+                }
+                
+                .btn-cantidad:hover {
+                    background: var(--color-primary);
+                    color: white;
+                }
+                
+                .btn-eliminar {
+                    background: none;
+                    border: none;
+                    cursor: pointer;
+                    font-size: 18px;
+                    opacity: 0.5;
+                    transition: opacity 0.3s;
+                }
+                
+                .btn-eliminar:hover {
+                    opacity: 1;
+                }
+                
+                .carrito-totales {
+                    padding: 20px;
+                    background: #f8f9fa;
+                    border-top: 2px solid var(--color-primary);
+                }
+                
+                .total-linea {
+                    display: flex;
+                    justify-content: space-between;
+                    margin-bottom: 10px;
+                }
+                
+                .total-final {
+                    font-weight: bold;
+                    font-size: 1.2rem;
+                    color: var(--color-primary);
+                    padding-top: 10px;
+                    border-top: 2px dashed #ddd;
+                }
+                
+                .btn-comprar {
+                    width: 100%;
+                    padding: 15px;
+                    background: var(--gradient-primary);
+                    color: white;
+                    border: none;
+                    border-radius: 8px;
+                    font-weight: 600;
+                    font-size: 1.1rem;
+                    cursor: pointer;
+                    margin: 15px 0 10px 0;
+                }
+                
+                .btn-vaciar {
+                    width: 100%;
+                    padding: 10px;
+                    background: white;
+                    color: #666;
+                    border: 1px solid #ddd;
+                    border-radius: 8px;
+                    cursor: pointer;
+                }
+                
+                @keyframes slideIn {
+                    from {
+                        transform: translateX(100%);
+                        opacity: 0;
+                    }
+                    to {
+                        transform: translateX(0);
+                        opacity: 1;
+                    }
+                }
+                
+                @keyframes slideOut {
+                    from {
+                        transform: translateX(0);
+                        opacity: 1;
+                    }
+                    to {
+                        transform: translateX(100%);
+                        opacity: 0;
+                    }
+                }
+            `;
+            document.head.appendChild(estilos);
+        }
+
+        // Inicializar
+        init() {
+            this.actualizarContadorCarrito();
+            
+            // Botón del carrito en el header
+            const cartLink = document.querySelector('.top-bar__link[href*="carrito"]');
+            if (cartLink) {
+                cartLink.addEventListener('click', (e) => {
+                    e.preventDefault();
+                    const carritoPanel = document.getElementById('carrito-flotante');
+                    if (carritoPanel) {
+                        carritoPanel.classList.toggle('visible');
+                    } else {
+                        this.mostrarCarritoFlotante();
+                        setTimeout(() => {
+                            document.getElementById('carrito-flotante').classList.add('visible');
+                        }, 10);
+                    }
+                });
+            }
+        }
+    }
+
+    // ============================================
+    // INICIALIZAR CARRITO
+    // ============================================
+    const carrito = new CarritoCompras();
+
+    // ============================================
+    // CONFIGURAR BOTONES DE PRODUCTOS
+    // ============================================
+    document.addEventListener('DOMContentLoaded', function() {
+        
+        // Menú móvil
+        const toggleBtn = document.querySelector('.nav__toggle');
+        const navMenu = document.querySelector('.nav__menu');
+        
+        if (toggleBtn && navMenu) {
+            toggleBtn.addEventListener('click', function() {
+                if (navMenu.style.display === 'flex') {
+                    navMenu.style.display = 'none';
+                } else {
+                    navMenu.style.display = 'flex';
+                }
+            });
+        }
+        
+        // BOTONES DE AÑADIR AL CARRITO
+        const addToCartButtons = document.querySelectorAll('.btn--add-to-cart, .product-card .btn');
+        
+        addToCartButtons.forEach((button, index) => {
+            button.addEventListener('click', function(e) {
+                e.preventDefault();
+                
+                // Encontrar la tarjeta del producto
+                const productCard = this.closest('.product-card');
+                
+                if (productCard) {
+                    // Extraer información del producto
+                    const nombre = productCard.querySelector('.product-card__title')?.textContent || 'Producto MotoSport';
+                    const precioTexto = productCard.querySelector('.price__current')?.textContent || '99.99';
+                    const precio = parseFloat(precioTexto.replace('€', '').replace(',', '.'));
+                    
+                    // Crear ID único basado en el índice y nombre
+                    const id = index + 1;
+                    
+                    // Obtener imagen (placeholder)
+                    const imagen = productCard.querySelector('.product-card__image')?.src || 'data:image/svg+xml,%3Csvg xmlns=\'http://www.w3.org/2000/svg\' width=\'300\' height=\'300\' viewBox=\'0 0 300 300\'%3E%3Crect width=\'300\' height=\'300\' fill=\'%23ff6b00\'/%3E%3Ctext x=\'150\' y=\'150\' font-family=\'Arial\' font-size=\'16\' fill=\'%23fff\' text-anchor=\'middle\'%3EProducto%3C/text%3E%3C/svg%3E';
+                    
+                    // Crear objeto producto
+                    const producto = {
+                        id: id,
+                        nombre: nombre,
+                        precio: precio,
+                        imagen: imagen
+                    };
+                    
+                    // Agregar al carrito
+                    carrito.agregarProducto(producto);
+                    
+                    // Feedback visual en el botón
+                    const originalText = this.textContent;
+                    this.textContent = '✓ Añadido';
+                    this.style.background = 'linear-gradient(135deg, #4CAF50, #45a049)';
+                    
+                    setTimeout(() => {
+                        this.textContent = originalText;
+                        this.style.background = '';
+                    }, 1500);
+                }
+            });
+        });
+        
+        // Productos de la tabla
+        const tableProducts = document.querySelectorAll('.products-table__row');
+        
+        tableProducts.forEach((row, index) => {
+            // Agregar botón a cada fila si no existe
+            const cells = row.querySelectorAll('.products-table__cell');
+            if (cells.length >= 3) {
+                const nombre = cells[0]?.textContent?.split('REF')[0]?.trim() || 'Producto';
+                const precioTexto = cells[2]?.textContent || '99.99';
+                const precio = parseFloat(precioTexto.replace('€', '').replace(',', '.'));
+                
+                // Crear botón de compra rápido
+                const accionCell = document.createElement('td');
+                accionCell.className = 'products-table__cell';
+                accionCell.innerHTML = `<button class="btn btn--small compra-rapida" data-id="t${index}" data-nombre="${nombre}" data-precio="${precio}">➕ Comprar</button>`;
+                
+                // Solo agregar si no existe
+                if (!row.querySelector('.compra-rapida')) {
+                    row.appendChild(accionCell);
+                }
+            }
+        });
+        
+        // Event listeners para compra rápida
+        document.querySelectorAll('.compra-rapida').forEach((btn, index) => {
+            btn.addEventListener('click', function() {
+                const nombre = this.dataset.nombre || 'Producto';
+                const precio = parseFloat(this.dataset.precio) || 99.99;
+                const id = parseInt(this.dataset.id?.replace('t', '')) || index + 100;
+                
+                const producto = {
+                    id: id,
+                    nombre: nombre,
+                    precio: precio,
+                    imagen: 'data:image/svg+xml,%3Csvg xmlns=\'http://www.w3.org/2000/svg\' width=\'300\' height=\'300\' viewBox=\'0 0 300 300\'%3E%3Crect width=\'300\' height=\'300\' fill=\'%23ff6b00\'/%3E%3Ctext x=\'150\' y=\'150\' font-family=\'Arial\' font-size=\'16\' fill=\'%23fff\' text-anchor=\'middle\'%3E' + encodeURIComponent(nombre) + '%3C/text%3E%3C/svg%3E'
+                };
+                
+                carrito.agregarProducto(producto);
+                
+                this.textContent = '✓ Añadido';
+                setTimeout(() => {
+                    this.textContent = '➕ Comprar';
+                }, 1500);
+            });
+        });
+        
+        // Newsletter
+        const newsletterForm = document.querySelector('.newsletter__form');
+        
+        if (newsletterForm) {
+            newsletterForm.addEventListener('submit', function(e) {
+                e.preventDefault();
+                const input = this.querySelector('input');
+                if (input && input.value.includes('@')) {
+                    carrito.mostrarNotificacion('📧 ¡Gracias por suscribirte!', 'success');
+                    input.value = '';
+                } else {
+                    carrito.mostrarNotificacion('❌ Email inválido', 'error');
+                }
+            });
+        }
+        
+        // Formulario de contacto
+        const contactForm = document.getElementById('contact-form');
+        
+        if (contactForm) {
+            contactForm.addEventListener('submit', function(e) {
+                e.preventDefault();
+                carrito.mostrarNotificacion('✓ Mensaje enviado correctamente', 'success');
+                this.reset();
+            });
+        }
+        
+        // Inicializar carrito
+        carrito.init();
+    });
+
+    // Agregar estilos para notificaciones y botones pequeños
+    const estilosAdicionales = document.createElement('style');
+    estilosAdicionales.textContent = `
+        .notificacion {
+            position: fixed;
+            top: 20px;
+            right: 20px;
+            padding: 15px 25px;
+            border-radius: 8px;
+            color: white;
+            font-weight: 500;
+            z-index: 10000;
+            animation: slideIn 0.3s ease;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+        }
+        
+        .btn--small {
+            padding: 5px 10px;
+            font-size: 12px;
+            background: var(--gradient-primary);
+            color: white;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+        }
+        
+        .compra-rapida {
+            padding: 5px 10px;
+            background: var(--gradient-primary);
+            color: white;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+            font-size: 12px;
+            transition: all 0.3s;
+        }
+        
+        .compra-rapida:hover {
+            transform: scale(1.05);
+        }
+    `;
+    document.head.appendChild(estilosAdicionales);
+</script>
